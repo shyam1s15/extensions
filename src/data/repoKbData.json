@@ -1,0 +1,806 @@
+{
+  "entries": [
+    {
+      "id": "nexon-ev-gen1",
+      "name": "Tata Nexon EV (Gen 1, 2020-2022, pre-facelift)",
+      "aliases": [
+        "nexon ev gen 1",
+        "nexon ev first gen",
+        "nexon ev pre facelift",
+        "nexon ev 30 2",
+        "nexon ev 30.2",
+        "tata nexon ev"
+      ],
+      "badge": "Real range ~160-200 km",
+      "fields": {
+        "realRange": "About 160-200 km in normal use. In heavy city traffic with AC, expect only 140-170 km. Highway at 80-100 kmph: ~170-190 km.",
+        "claimedRange": "ARAI claimed 312 km (much less in real use)",
+        "batteryEngine": "30.2 kWh battery, 129 PS motor. AC charging is slow (3.3 kW); DC fast charging up to 50 kW.",
+        "charging": "Full AC charge takes ~8-9 hours. Check the charging port and cable condition.",
+        "typicalUsedPrice": "Often listed around Rs 6.5 - 10 lakh (year, km and battery health matter most). Check current OLX prices before deciding.",
+        "runningCost": "Very low running cost (about Rs 1-1.5/km electricity). Battery is the big item - price depends heavily on its health.",
+        "commonIssues": "Battery health (%) is the #1 thing to check - ask for a service-centre or OBD health report. Also check 12V battery, coolant level/leaks, charging port, and front suspension noise.",
+        "buyingTips": "Early Gen 1 cars have low real range - do not trust the 312 km figure. If your daily drive is under ~120 km, it can work. Ask for battery warranty papers (typically 8 years / 1.6 lakh km).",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-ev-max",
+      "name": "Tata Nexon EV Max (2022 onwards)",
+      "aliases": [
+        "nexon ev max",
+        "nexon ev 40 5",
+        "nexon ev 40.5"
+      ],
+      "badge": "Real range ~250-320 km",
+      "fields": {
+        "realRange": "About 250-320 km in normal use. City with AC: ~240-280 km. Highway: ~260-320 km depending on speed.",
+        "claimedRange": "ARAI claimed 453 km",
+        "batteryEngine": "40.5 kWh battery, 105 kW (143 PS) motor. Faster DC charging than Gen 1.",
+        "charging": "DC fast charging up to 50 kW. Full AC charge ~6-7 hours.",
+        "typicalUsedPrice": "Often listed around Rs 11 - 15 lakh depending on year and km.",
+        "runningCost": "About Rs 1-1.5/km. Better range means it can also do inter-city trips.",
+        "commonIssues": "Check battery health report, coolant, 12V battery, and software/charge-port issues.",
+        "buyingTips": "Much better than Gen 1 for highway use. Still compare battery health % between cars - it matters more than odometer km.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-ev-facelift",
+      "name": "Tata Nexon EV Facelift (2023 onwards)",
+      "aliases": [
+        "nexon ev facelift",
+        "new nexon ev",
+        "nexon ev medium range",
+        "nexon ev long range",
+        "nexon ev lr"
+      ],
+      "badge": "Real range ~190-340 km (depends on variant)",
+      "fields": {
+        "realRange": "Medium Range (30 kWh): about 190-230 km real. Long Range (40.5 kWh, 2023-24): about 280-340 km real. Later Long Range cars (2024+) may have a 45 kWh battery (~320-380 km real) - confirm battery size.",
+        "claimedRange": "ARAI claimed 325 km (Medium) / 465 km (Long Range 40.5)",
+        "batteryEngine": "30 kWh or 40.5 kWh battery depending on variant. Confirm which variant the listing is.",
+        "charging": "DC fast charging; Long Range supports faster charging.",
+        "typicalUsedPrice": "New-ish cars; used prices stay close to new. Compare with the variant (MR vs LR).",
+        "runningCost": "About Rs 1-1.5/km.",
+        "commonIssues": "Check battery health, software updates done, and any recall work completed at a Tata service centre.",
+        "buyingTips": "Always confirm MR vs LR variant - the range difference is big. Do not compare an MR price with an LR car.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-ev-facelift-mr",
+      "name": "Tata Nexon EV Facelift - Medium Range (2023-2024)",
+      "aliases": [
+        "nexon ev medium range",
+        "nexon ev mr",
+        "nexon ev 30 kwh",
+        "nexon ev 30kwh"
+      ],
+      "badge": "Real range ~190-230 km (Medium Range)",
+      "fields": {
+        "realRange": "About 190-230 km real. City with AC: about 180-210 km. Less than Long Range / 45 kWh cars.",
+        "claimedRange": "ARAI claimed 325 km",
+        "batteryEngine": "30 kWh battery (facelift Medium Range, from Sep 2023).",
+        "charging": "DC fast charging available; AC overnight charging is the usual plan.",
+        "typicalUsedPrice": "2023-24 cars often listed around Rs 11 - 16 lakh in 2026 (battery health matters most).",
+        "runningCost": "About Rs 1-1.5/km electricity.",
+        "commonIssues": "Battery health report is a must. Many ads confuse Medium Range with Long Range - confirm the exact variant/battery. Also check coolant and 12V battery.",
+        "buyingTips": "Compare only with other Medium Range cars. If your daily drive is over ~150 km, look at Long Range / 45 kWh instead.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-ev-facelift-lr",
+      "name": "Tata Nexon EV Facelift - Long Range 40.5 kWh (2023-2024)",
+      "aliases": [
+        "nexon ev long range",
+        "nexon ev lr",
+        "nexon ev 40 5 facelift"
+      ],
+      "badge": "Real range ~280-340 km (Long Range 40.5)",
+      "fields": {
+        "realRange": "About 280-340 km real in normal use. Highway at high speed drops it a lot.",
+        "claimedRange": "ARAI claimed 465 km",
+        "batteryEngine": "40.5 kWh battery (facelift Long Range, Sep 2023 to 2024). Similar battery size to the older EV Max, newer car/software.",
+        "charging": "DC fast charging; faster than Medium Range. Check which charger cables are supplied.",
+        "typicalUsedPrice": "2023-24 cars often listed around Rs 13 - 18 lakh in 2026 (battery health and year dependent).",
+        "runningCost": "About Rs 1-1.5/km.",
+        "commonIssues": "Battery health report, coolant leaks, 12V battery, and software updates pending. Confirm it is 40.5 kWh and not the later 45 kWh (worth more).",
+        "buyingTips": "Good highway-capable EV if battery health is 90%+. Do not confuse with Medium Range price levels.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-ev-45",
+      "name": "Tata Nexon EV 45 - 45 kWh (2024 onwards)",
+      "aliases": [
+        "nexon ev 45",
+        "nexon ev 45 kwh",
+        "nexon ev 45kwh"
+      ],
+      "badge": "Real range ~320-380 km (45 kWh)",
+      "fields": {
+        "realRange": "About 320-380 km real depending on speed and AC. At steady 100+ kmph highway speeds, expect closer to 300 km.",
+        "claimedRange": "Claimed about 489 km (ARAI/MIDC figure quoted at launch)",
+        "batteryEngine": "45 kWh battery. Launched Sep 2024 as the larger-battery Long Range option (replaces 40.5 kWh Long Range in most listings after that).",
+        "charging": "DC fast charging up to about 100 kW claimed (roughly 20-80% in ~40 minutes). Confirm the home charger supplied with the car.",
+        "typicalUsedPrice": "2024-25 cars often listed around Rs 15 - 20 lakh in 2026. Prices were cut when new, so compare current listings carefully.",
+        "runningCost": "About Rs 1-1.5/km, with real highway range.",
+        "commonIssues": "Confirm it really is the 45 kWh car - many ads only say 'Long Range'. Battery health/fast-charge history, coolant, 12V battery, software updates.",
+        "buyingTips": "Ask for the battery size (45 kWh) in writing before paying. A 2023 Long Range is 40.5 kWh; a 2025 Long Range is usually this 45 kWh car.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "curvv-ev-generic",
+      "name": "Tata Curvv EV (battery size not shown)",
+      "aliases": [
+        "tata curvv ev",
+        "curvv ev"
+      ],
+      "badge": "Battery 45 or 55 kWh - open listing",
+      "fields": {
+        "realRange": "45 kWh version: about 300-360 km real. 55 kWh version: about 380-450 km real. The card usually does not say which battery this car has.",
+        "claimedRange": "Claimed about 430 km (45 kWh) / 502 km (55 kWh) at launch",
+        "batteryEngine": "45 kWh or 55 kWh battery (Curvv.ev coupe-SUV, launched Aug 2024).",
+        "charging": "DC fast charging up to 70 kW claimed. Confirm battery size - range and price differ a lot by variant.",
+        "typicalUsedPrice": "Big gap by battery: 45 kWh cars are much cheaper than 55 kWh cars. Check the variant before judging any price.",
+        "runningCost": "About Rs 1-1.5/km.",
+        "commonIssues": "Confirm 45 vs 55 kWh first. Then battery health, rear headroom (sloping roof roofline), software/camera updates.",
+        "buyingTips": "Never compare a 45 kWh Curvv EV price with a 55 kWh car. Ask for battery size and variant name.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "curvv-ev-45",
+      "name": "Tata Curvv EV - 45 kWh (2024 onwards)",
+      "aliases": [
+        "curvv ev 45",
+        "curvv ev 45 kwh",
+        "curvv ev 45kwh",
+        "tata curvv ev 45"
+      ],
+      "badge": "Real range ~300-360 km (45 kWh)",
+      "fields": {
+        "realRange": "About 300-360 km real in normal use. Steady high-speed highway driving brings it closer to 280-320 km.",
+        "claimedRange": "Claimed about 430 km at launch",
+        "batteryEngine": "45 kWh battery, about 110 kW motor (Curvv.ev, launched Aug 2024).",
+        "charging": "DC fast charging up to 70 kW claimed (20-80% in roughly 40 minutes). AC overnight charging for daily use.",
+        "typicalUsedPrice": "2024-25 cars often listed around Rs 16 - 23 lakh in 2026. EV on-road prices vary a lot by state, so compare within your state.",
+        "runningCost": "About Rs 1-1.5/km.",
+        "commonIssues": "Battery health report and fast-charge history. Rear headroom is tight for tall passengers because of the coupe roofline. Check software/360 camera updates on early cars.",
+        "buyingTips": "Confirm it is the 45 kWh (not 55). Good city/highway balance, but the 55 kWh car is the better long-distance buy if budget allows.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "curvv-ev-55",
+      "name": "Tata Curvv EV - 55 kWh (2024 onwards)",
+      "aliases": [
+        "curvv ev 55",
+        "curvv ev 55 kwh",
+        "curvv ev 55kwh",
+        "tata curvv ev 55"
+      ],
+      "badge": "Real range ~380-450 km (55 kWh)",
+      "fields": {
+        "realRange": "About 380-450 km real in normal mixed use. Careful highway driving can stretch further; 110+ kmph cuts it a lot.",
+        "claimedRange": "Claimed about 502 km at launch",
+        "batteryEngine": "55 kWh battery, about 122 kW motor (Curvv.ev long-range version, Aug 2024 onwards).",
+        "charging": "DC fast charging up to 70 kW claimed. This is the version to buy for regular highway trips.",
+        "typicalUsedPrice": "2024-25 cars often listed around Rs 19 - 27 lakh in 2026 (variant and state dependent).",
+        "runningCost": "About Rs 1-1.5/km - cheapest highway running in this class.",
+        "commonIssues": "Battery health and charging history, tyres, software updates. Confirm 55 kWh in the listing/RC papers - sellers sometimes write only 'Curvv EV'.",
+        "buyingTips": "If the price looks like a 45 kWh car, double-check the battery. Verified 55 kWh + good battery health = the best Curvv EV buy.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "punch-ev",
+      "name": "Tata Punch EV",
+      "aliases": [
+        "punch ev",
+        "tata punch ev"
+      ],
+      "badge": "Real range ~170-290 km (depends on battery)",
+      "fields": {
+        "realRange": "Standard (25 kWh): about 170-210 km real. Long Range (35 kWh): about 240-290 km real.",
+        "claimedRange": "ARAI claimed 315 km (Standard) / 421 km (Long Range)",
+        "batteryEngine": "25 kWh or 35 kWh battery. Confirm the battery size in the listing.",
+        "charging": "DC fast charging available on higher variants.",
+        "typicalUsedPrice": "Check variant first - Long Range cars cost clearly more.",
+        "runningCost": "About Rs 1/km. Small car, cheap to run in the city.",
+        "commonIssues": "Check battery health, charging cables supplied, and panel gaps / accident repair signs.",
+        "buyingTips": "Good city car. If your daily run is long on highways, choose the Long Range battery.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "tiago-ev",
+      "name": "Tata Tiago EV",
+      "aliases": [
+        "tiago ev",
+        "tata tiago ev"
+      ],
+      "badge": "Real range ~130-220 km (depends on battery)",
+      "fields": {
+        "realRange": "19.2 kWh battery: about 130-170 km real. 24 kWh battery: about 170-220 km real.",
+        "claimedRange": "ARAI claimed 250 km (19.2 kWh) / 315 km (24 kWh)",
+        "batteryEngine": "19.2 kWh or 24 kWh battery. Ask which one this car has.",
+        "charging": "AC charging is slow on this car; check DC fast-charge support by variant.",
+        "typicalUsedPrice": "Usually one of the cheapest EV options on OLX; battery health decides the right price.",
+        "runningCost": "Very low running cost (about Rs 1/km).",
+        "commonIssues": "Battery health report is a must. Also check charging port, coolant and 12V battery.",
+        "buyingTips": "Fine for short city trips. Not a highway car for the small-battery version.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "tigor-ev",
+      "name": "Tata Tigor EV",
+      "aliases": [
+        "tigor ev",
+        "tata tigor ev"
+      ],
+      "badge": "Real range ~180-230 km",
+      "fields": {
+        "realRange": "About 180-230 km in normal use (26 kWh versions). Very early fleet cars had a much smaller battery - check the year carefully.",
+        "claimedRange": "ARAI claimed about 306 km (26 kWh version)",
+        "batteryEngine": "26 kWh battery on most retail cars (early fleet cars: 16.5 kWh - avoid for personal use).",
+        "charging": "Check which charger types this car supports.",
+        "typicalUsedPrice": "Often cheap on OLX because many were fleet/taxi cars. Check battery health and fast-charge history.",
+        "runningCost": "Low running cost, but ex-fleet cars may need tyres/brakes sooner.",
+        "commonIssues": "Ask if it was a fleet/taxi car. Check battery health, interior wear, and service history.",
+        "buyingTips": "A very cheap EV deal can hide a tired battery. Get the health report before paying any token amount.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "mg-zs-ev",
+      "name": "MG ZS EV",
+      "aliases": [
+        "mg zs ev",
+        "zs ev",
+        "mg zs"
+      ],
+      "badge": "Real range ~220-340 km (depends on year)",
+      "fields": {
+        "realRange": "Older 44.5 kWh cars: about 220-260 km real. Newer 50.3 kWh cars: about 280-340 km real.",
+        "claimedRange": "ARAI claimed about 340 km (old) / 461 km (new)",
+        "batteryEngine": "44.5 kWh (older) or 50.3 kWh (newer) battery. Confirm the year/variant.",
+        "charging": "DC fast charging supported - a big advantage over small Tata EVs.",
+        "typicalUsedPrice": "Drops faster than petrol cars; compare battery health between listings.",
+        "runningCost": "About Rs 1-1.5/km.",
+        "commonIssues": "Battery health, charging port, ADAS/sensor faults on newer cars, and tyre wear.",
+        "buyingTips": "Check which battery it has - the newer 50.3 kWh car is a much better highway car.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "hyundai-kona-ev",
+      "name": "Hyundai Kona Electric",
+      "aliases": [
+        "kona electric",
+        "hyundai kona ev",
+        "kona ev"
+      ],
+      "badge": "Real range ~260-320 km",
+      "fields": {
+        "realRange": "About 260-320 km in normal mixed use.",
+        "claimedRange": "ARAI claimed 452 km",
+        "batteryEngine": "39.2 kWh battery.",
+        "charging": "DC fast charging supported.",
+        "typicalUsedPrice": "Limited cars in India; prices vary. Battery health decides value.",
+        "runningCost": "About Rs 1-1.5/km.",
+        "commonIssues": "Battery recall history (check Hyundai service record), 12V battery, charging port.",
+        "buyingTips": "Ask for the recall/service proof. These are rare - compare carefully before booking.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "xuv400",
+      "name": "Mahindra XUV400 EV",
+      "aliases": [
+        "mahindra xuv400",
+        "xuv400",
+        "xuv 400"
+      ],
+      "badge": "Real range ~220-320 km (depends on battery)",
+      "fields": {
+        "realRange": "34.5 kWh: about 220-260 km real. 39.4 kWh: about 260-320 km real.",
+        "claimedRange": "ARAI claimed 375 km / 456 km",
+        "batteryEngine": "34.5 kWh or 39.4 kWh battery - confirm variant.",
+        "charging": "DC fast charging available.",
+        "typicalUsedPrice": "Check variant and battery health.",
+        "runningCost": "About Rs 1-1.5/km.",
+        "commonIssues": "Battery health, software updates, and service-centre experience in your city.",
+        "buyingTips": "Confirm battery size before comparing prices with other XL/Brezza-sized EVs.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "ec3-ev",
+      "name": "Citroen eC3",
+      "aliases": [
+        "citroen ec3 ev",
+        "e c3",
+        "ec3 electric"
+      ],
+      "badge": "Real range ~180-230 km",
+      "fields": {
+        "realRange": "About 180-230 km in normal use.",
+        "claimedRange": "ARAI claimed 320 km",
+        "batteryEngine": "29.2 kWh battery.",
+        "charging": "Basic charging speeds; plan overnight AC charging.",
+        "typicalUsedPrice": "Usually listed cheap; check battery health and service network near you.",
+        "runningCost": "Low running cost, but resale can be slow.",
+        "commonIssues": "Battery health, parts availability, and aftersales in your city.",
+        "buyingTips": "Only buy if a Citroen service centre is reasonably close.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "mg-comet",
+      "name": "MG Comet EV",
+      "aliases": [
+        "mg comet",
+        "comet ev"
+      ],
+      "badge": "Real range ~110-150 km",
+      "fields": {
+        "realRange": "About 110-150 km - strictly a short city car.",
+        "claimedRange": "ARAI claimed 230 km",
+        "batteryEngine": "17.3 kWh battery.",
+        "charging": "AC charging only (slow).",
+        "typicalUsedPrice": "Cheap to buy; resale also soft.",
+        "runningCost": "Very cheap per km, but range is the limit.",
+        "commonIssues": "Battery health, charger condition, and whether it suits your daily distance honestly.",
+        "buyingTips": "Only if your daily city run is under ~80 km with home charging.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-generic",
+      "name": "Tata Nexon (fuel not shown in card)",
+      "aliases": [
+        "tata nexon"
+      ],
+      "badge": "Fuel not shown - open listing for range / mileage",
+      "fields": {
+        "realRange": "Card does not show fuel or generation. Pre-facelift (2022-23): petrol ~13-16 km/l, diesel ~18-22 km/l. Facelift (2023+): petrol ~13-17, diesel ~18-22, CNG ~20-24 km/kg. EV Gen 1 (pre-2023) only ~160-200 km range.",
+        "claimedRange": "Depends on fuel type and year - confirm the variant inside the listing.",
+        "batteryEngine": "Pre-facelift (until 2023): XE/XM/XZ/XZ+ variants. Facelift (Sep 2023+): Smart/Pure/Creative/Fearless variants. Petrol, diesel, CNG (2024+) or EV battery depending on variant.",
+        "charging": "EV versions charge slowly on AC (Gen 1). It is an EV only if the listing says EV / electric. 2024+ CNG cars are factory petrol+CNG.",
+        "typicalUsedPrice": "Varies hugely by year and fuel: 2022 petrol cars from about Rs 6 lakh, 2024-25 facelift/CNG/EV cars often Rs 9-20 lakh+. Compare year + fuel first.",
+        "runningCost": "Petrol/diesel running cost is normal for the segment. EV running cost is low, but early EV range is low.",
+        "commonIssues": "First confirm generation (pre-facelift vs facelift) and fuel. Then check the issues for that version (see the separate Petrol / Diesel / CNG / EV entries).",
+        "buyingTips": "Open the listing and check year, fuel, gearbox and battery size before judging the price - two 'Nexon' ads can be very different cars.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-petrol",
+      "name": "Tata Nexon Petrol (Pre-facelift, 2022-2023)",
+      "aliases": [
+        "nexon petrol",
+        "tata nexon 1.2",
+        "nexon xz",
+        "nexon xm"
+      ],
+      "badge": "Mileage ~13-16 km/l (petrol)",
+      "fields": {
+        "realRange": "About 13-16 km/l in the city (petrol manual), 16-19 km/l on highways with a light foot.",
+        "claimedRange": "Company claimed ~17-19 km/l depending on year/gearbox",
+        "batteryEngine": "1.2L turbo petrol, 120 PS (BS6 cars). Manual or AMT - no DCT in pre-facelift. Variants: XE, XM, XZ, XZ+, XZ+(S). Tank about 44 litres.",
+        "typicalUsedPrice": "2022-23 cars often listed around Rs 6 - 9.5 lakh in 2026 (km and gearbox dependent).",
+        "runningCost": "Petrol + higher service cost than Maruti cars. Check AMT clutch behaviour in traffic.",
+        "commonIssues": "AMT jerks in traffic (older cars), turbo/engine oil timing, infotainment issues, rust on underbody edges.",
+        "buyingTips": "Test in city traffic, not just on an empty road. Check service history for oil changes.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-diesel",
+      "name": "Tata Nexon Diesel (Pre-facelift, 2022-2023)",
+      "aliases": [
+        "nexon diesel",
+        "nexon xz diesel"
+      ],
+      "badge": "Mileage ~18-22 km/l (diesel)",
+      "fields": {
+        "realRange": "About 18-22 km/l real (diesel). One of the most efficient small SUVs in India.",
+        "claimedRange": "Company claimed ~21-24 km/l",
+        "batteryEngine": "1.5L diesel, 110 PS / 260 Nm. Manual or AMT. Variants: XE, XM, XZ, XZ+.",
+        "typicalUsedPrice": "2022-23 cars often listed around Rs 7 - 10.5 lakh in 2026. Diesel holds value better if km is low.",
+        "runningCost": "Fuel cost per km is low; diesel service (oil, filters) is a little costlier.",
+        "commonIssues": "DPF (only if mostly short city trips), clutch wear, EGR soot, turbo noise.",
+        "buyingTips": "If your use is mostly short city trips, a petrol may actually suit you better than diesel.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-petrol-facelift",
+      "name": "Tata Nexon Petrol Facelift (2023 onwards)",
+      "aliases": [
+        "nexon facelift petrol",
+        "new nexon petrol",
+        "nexon fearless",
+        "nexon creative petrol",
+        "nexon pure petrol",
+        "nexon smart petrol"
+      ],
+      "badge": "Mileage ~13-17 km/l (petrol facelift)",
+      "fields": {
+        "realRange": "Manual about 14-17 km/l real. AMT about 13-16 km/l. 7-speed DCA about 12-15 km/l in city traffic.",
+        "claimedRange": "Company claimed roughly 19-20 km/l (manual)",
+        "batteryEngine": "1.2L turbo petrol, 120 PS / 170 Nm (facelift from Sep 2023). Manual, AMT or 7-speed dual-clutch (DCA). Variants: Smart, Pure, Creative, Fearless (Fearless+/Red Dark on some years).",
+        "charging": "Petrol only. DCA cars give less mileage in bumper-to-bumper traffic.",
+        "typicalUsedPrice": "2023-25 cars often listed around Rs 8 - 13 lakh in 2026 (variant and gearbox dependent).",
+        "runningCost": "Petrol running cost is normal for a turbo SUV. DCA repair (if abused) is costly - test properly in traffic.",
+        "commonIssues": "DCA behaviour/shudder in traffic on abused cars, sunroof drain leaks on sunroof variants, early infotainment/camera software bugs (check updates done at service centre).",
+        "buyingTips": "Confirm gearbox (manual/AMT/DCA) and exact variant - Fearless/DCA cars cost clearly more. Always test in traffic, not just on an open road.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-diesel-facelift",
+      "name": "Tata Nexon Diesel Facelift (2023 onwards)",
+      "aliases": [
+        "nexon facelift diesel",
+        "new nexon diesel",
+        "nexon fearless diesel",
+        "nexon creative diesel"
+      ],
+      "badge": "Mileage ~18-22 km/l (diesel facelift)",
+      "fields": {
+        "realRange": "About 18-22 km/l real. Manual is best; AMT slightly less in the city.",
+        "claimedRange": "Company claimed roughly 23-24 km/l",
+        "batteryEngine": "1.5L diesel, 115 PS / 260 Nm (facelift from Sep 2023). Manual or AMT. Variants: Smart, Pure, Creative, Fearless.",
+        "charging": "Diesel only. Best highway mileage in the Nexon range.",
+        "typicalUsedPrice": "2023-25 cars often listed around Rs 9 - 14 lakh in 2026.",
+        "runningCost": "Low fuel cost per km; diesel service (oil/filters) is a little costlier than petrol.",
+        "commonIssues": "DPF clogging if used only for short city trips, EGR soot at high km, AMT clutch wear, software updates pending on early facelift cars.",
+        "buyingTips": "Best pick if you drive long distances. If your use is mostly short city trips, petrol or CNG may suit you better than diesel.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "nexon-cng",
+      "name": "Tata Nexon CNG (2024 onwards, factory petrol+CNG)",
+      "aliases": [
+        "nexon cng",
+        "nexon icng",
+        "nexon petrol cng"
+      ],
+      "badge": "CNG mileage ~20-24 km/kg",
+      "fields": {
+        "realRange": "CNG mode: about 20-24 km/kg real. Petrol mode: about 13-16 km/l. Full-load and AC driving reduces both.",
+        "claimedRange": "Company claimed about 24 km/kg in CNG mode",
+        "batteryEngine": "1.2L turbo petrol + factory-fitted CNG with twin-cylinder setup (launched Sep 2024, India's first turbo-petrol CNG SUV). Manual first; AMT CNG added later - check the listing gearbox.",
+        "charging": "CNG note: check the RC book has CNG endorsed, cylinder hydro-test/validity papers, and load/boot space with the cylinders fitted.",
+        "typicalUsedPrice": "2024-25 cars are still newish and scarce; often listed around Rs 9.5 - 13.5 lakh in 2026.",
+        "runningCost": "Cheapest per-km fuel cost in the Nexon range if a CNG pump is near you.",
+        "commonIssues": "Only buy factory CNG with papers - avoid local-fitted kits. Check for CNG leaks/service at an authorised centre, and boot space practicality for your family.",
+        "buyingTips": "Test-drive in both CNG and petrol modes. Makes sense only if you can refuel CNG near home or office every few days.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "curvv-generic",
+      "name": "Tata Curvv (fuel not shown in card)",
+      "aliases": [
+        "tata curvv"
+      ],
+      "badge": "Fuel not shown - open listing for mileage / range",
+      "fields": {
+        "realRange": "Card does not show the fuel. Petrol (1.2 turbo): about 12-16 km/l real. Diesel (1.5): about 16-19 km/l. Curvv EV: 45 kWh ~300-360 km, 55 kWh ~380-450 km real range.",
+        "claimedRange": "Depends on version - petrol roughly 17-19 km/l, diesel roughly 19-20 km/l claimed; EV claimed 430/502 km by battery.",
+        "batteryEngine": "Coupe-SUV (launched 2024): 1.2L turbo petrol, 1.5L diesel, or EV battery (45/55 kWh) by variant.",
+        "charging": "Confirm fuel from the listing details before judging price - EV, diesel and petrol Curvv prices differ a lot.",
+        "typicalUsedPrice": "2024-25 cars often Rs 10.5 lakh (petrol) to Rs 27 lakh+ (EV 55) in 2026 listings. Always check fuel/battery first.",
+        "runningCost": "Petrol is thirstiest; diesel is the mileage pick; EV is cheapest per km.",
+        "commonIssues": "Sloping coupe roof reduces rear headroom and boot-opening usability - sit in the back seat yourself. Confirm fuel/gearbox/battery first.",
+        "buyingTips": "Open the listing and note: fuel, gearbox (manual/DCA), and for EV the battery size (45 vs 55 kWh).",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "curvv-petrol",
+      "name": "Tata Curvv Petrol (2024 onwards)",
+      "aliases": [
+        "curvv petrol",
+        "tata curvv petrol"
+      ],
+      "badge": "Mileage ~12-16 km/l (petrol)",
+      "fields": {
+        "realRange": "About 12-16 km/l real. Manual slightly better; 7-speed DCA in city traffic about 11-14 km/l.",
+        "claimedRange": "Company claimed roughly 17-19 km/l depending on gearbox",
+        "batteryEngine": "1.2L turbo petrol, 120 PS / 170 Nm (same engine family as Nexon facelift). Manual or 7-speed dual-clutch automatic (DCA).",
+        "charging": "Petrol only. Smooth DCA driving in traffic helps mileage a lot.",
+        "typicalUsedPrice": "2024-25 petrol cars often listed around Rs 11 - 17 lakh in 2026 (variant dependent).",
+        "runningCost": "Turbo-petrol running cost is higher than diesel/CNG rivals. DCA repair if abused is expensive.",
+        "commonIssues": "Test the DCA in bumper-to-bumper traffic (shudder = walk away). Check software/camera updates, sunroof drains on sunroof variants, and rear headroom.",
+        "buyingTips": "Confirm manual vs DCA and variant (Smart/Pure/Creative/Accomplished). Top variants add ADAS/360 camera - verify they work, do not just pay for features on paper.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "curvv-diesel",
+      "name": "Tata Curvv Diesel (2024 onwards)",
+      "aliases": [
+        "curvv diesel",
+        "tata curvv diesel"
+      ],
+      "badge": "Mileage ~16-19 km/l (diesel)",
+      "fields": {
+        "realRange": "About 16-19 km/l real (manual). One of the better highway-mileage coupe-SUVs.",
+        "claimedRange": "Company claimed roughly 19-20 km/l",
+        "batteryEngine": "1.5L diesel, 118 PS / 260 Nm, manual gearbox on most cars (diesel automatic availability is limited - confirm in the listing).",
+        "charging": "Diesel only. Best for highway-heavy use.",
+        "typicalUsedPrice": "2024-25 diesel cars often listed around Rs 11.5 - 18 lakh in 2026.",
+        "runningCost": "Low fuel cost per km on highways; diesel service is moderate.",
+        "commonIssues": "DPF issues if used only for short trips, clutch wear at high km. Also check rear headroom/boot opening (coupe design).",
+        "buyingTips": "Great pick for long highway runs. For pure short city use, petrol (or CNG Nexon) may be less trouble than diesel.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "punch-petrol",
+      "name": "Tata Punch (Petrol / CNG)",
+      "aliases": [
+        "punch petrol",
+        "punch cng",
+        "tata punch"
+      ],
+      "badge": "Mileage ~14-17 km/l, CNG ~25-28 km/kg",
+      "fields": {
+        "realRange": "Petrol: about 14-17 km/l city, 18-20 highway. CNG: about 25-28 km/kg.",
+        "claimedRange": "Company claimed ~18-20 km/l (petrol)",
+        "batteryEngine": "1.2L petrol, or petrol+CNG (iCNG) in newer cars.",
+        "typicalUsedPrice": "AMT cars and CNG cars price differently - compare like with like.",
+        "runningCost": "Cheap to run, especially CNG. Small tank means frequent fuel stops.",
+        "commonIssues": "AMT behaviour, AC cooling in strong heat, CNG kit fitment (factory vs aftermarket).",
+        "buyingTips": "For a daily city car, CNG version is the value pick if a pump is near you.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "creta",
+      "name": "Hyundai Creta",
+      "aliases": [
+        "hyundai creta",
+        "creta sx",
+        "creta ex"
+      ],
+      "badge": "Mileage ~12-19 km/l (depends on fuel)",
+      "fields": {
+        "realRange": "Petrol: about 12-15 km/l. Diesel: about 16-19 km/l. New 1.5 turbo petrol: about 11-14 km/l.",
+        "claimedRange": "Company claimed ~16-21 km/l depending on engine",
+        "batteryEngine": "1.5 petrol / 1.5 diesel / 1.5 turbo petrol (model year decides).",
+        "typicalUsedPrice": "Holds value well. Facelift and pre-facelift prices differ a lot.",
+        "runningCost": "Moderate. Diesel automatic is the comfortable highway option.",
+        "commonIssues": "Check which engine/gearbox it is before judging mileage. DCT cars: clutch shudder in traffic if abused.",
+        "buyingTips": "Ask for the exact variant name (SX, SX(O), 1.5 Turbo...) - prices and mileage change with it.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "baleno",
+      "name": "Maruti Baleno",
+      "aliases": [
+        "maruti baleno",
+        "baleno alpha",
+        "baleno zeta"
+      ],
+      "badge": "Mileage ~18-21 km/l (petrol)",
+      "fields": {
+        "realRange": "About 18-21 km/l (petrol manual). AMT gives about 1-2 km/l less.",
+        "claimedRange": "Company claimed ~22-24 km/l",
+        "batteryEngine": "1.2L petrol (K12/K15 mild-hybrid in newer cars).",
+        "typicalUsedPrice": "Strong resale. Petrol-manual with low km is the easiest to sell later.",
+        "runningCost": "Very cheap service and parts anywhere in India.",
+        "commonIssues": "Light body panels dent easily; check CVT/AMT oil if high km.",
+        "buyingTips": "One of the safest used buys in this segment if the service record is clean.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "swift",
+      "name": "Maruti Swift",
+      "aliases": [
+        "maruti swift",
+        "swift vdi",
+        "swift zdi",
+        "swift ldi"
+      ],
+      "badge": "Mileage ~18-24 km/l (depends on fuel)",
+      "fields": {
+        "realRange": "New petrol: about 18-22 km/l. Old diesel (VDI/ZDI): about 20-25 km/l.",
+        "claimedRange": "Company claimed ~23-25 km/l (petrol)",
+        "batteryEngine": "1.2L petrol (newer: 3-cylinder Z-series). Older diesels: 1.3L diesel.",
+        "typicalUsedPrice": "Very liquid resale. High-km taxi-use cars are common - check well.",
+        "runningCost": "Among the cheapest cars to maintain in India.",
+        "commonIssues": "Suspension wear at high km, clutch life, accident repair signs (very common).",
+        "buyingTips": "Check the service book carefully - Swifts are often run hard as taxis.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "brezza",
+      "name": "Maruti Brezza (Vitara Brezza)",
+      "aliases": [
+        "vitara brezza",
+        "maruti brezza",
+        "brezza zdi"
+      ],
+      "badge": "Mileage ~15-19 km/l (petrol), diesel higher",
+      "fields": {
+        "realRange": "Petrol: about 15-18 km/l. Old diesel cars: about 18-22 km/l.",
+        "claimedRange": "Company claimed ~17-20 km/l (petrol)",
+        "batteryEngine": "1.5L petrol (smart hybrid in newer cars); older cars had 1.3L diesel.",
+        "typicalUsedPrice": "Holds value well; hybrid variants carry a small premium.",
+        "runningCost": "Cheap Maruti service. Hybrid battery (if fitted) is small and cheap, not like a full EV.",
+        "commonIssues": "Check hybrid battery/fan if applicable, suspension at high km, touchscreen issues.",
+        "buyingTips": "Confirm petrol vs diesel and hybrid vs non-hybrid before comparing two listings.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "thar",
+      "name": "Mahindra Thar",
+      "aliases": [
+        "mahindra thar",
+        "thar lx",
+        "thar ax"
+      ],
+      "badge": "Mileage ~9-15 km/l (fuel matters a lot)",
+      "fields": {
+        "realRange": "Diesel: about 13-15 km/l. Petrol automatic: only about 9-12 km/l.",
+        "claimedRange": "Company claimed ~15-18 km/l (diesel figures are optimistic)",
+        "batteryEngine": "2.2L diesel or 2.0L turbo petrol.",
+        "typicalUsedPrice": "Huge demand - prices stay high. Check for off-road abuse underneath.",
+        "runningCost": "Tyres and fuel are costly. Servicing is not cheap either.",
+        "commonIssues": "Check underbody for off-road damage, 4x4 working, clutch life, and hard-top leak repairs.",
+        "buyingTips": "Lift it and look underneath. Check that 4WD actually engages before paying.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "innova-crysta",
+      "name": "Toyota Innova Crysta",
+      "aliases": [
+        "innova crysta",
+        "toyota innova crysta"
+      ],
+      "badge": "Mileage ~11-14 km/l (diesel)",
+      "fields": {
+        "realRange": "Diesel: about 11-14 km/l in mixed use. Manuals do slightly better.",
+        "claimedRange": "Company claimed ~14-15 km/l (diesel)",
+        "batteryEngine": "2.4L or 2.8L diesel.",
+        "typicalUsedPrice": "Very strong resale; clean low-km cars sell fast.",
+        "runningCost": "Servicing is costlier than Maruti/Hyundai, but the car rarely breaks down.",
+        "commonIssues": "Injector/EGR soot at high km, automatic gearbox oil, taxi-use wear.",
+        "buyingTips": "Mileage in the listing's odometer reading matters more than the year. Check service stamps.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "seltos",
+      "name": "Kia Seltos",
+      "aliases": [
+        "kia seltos",
+        "seltos htx",
+        "seltos gtx"
+      ],
+      "badge": "Mileage ~12-19 km/l (depends on fuel)",
+      "fields": {
+        "realRange": "Petrol: about 12-15 km/l. Diesel: about 16-19 km/l.",
+        "claimedRange": "Company claimed ~16-20 km/l depending on engine",
+        "batteryEngine": "1.5 petrol / 1.5 diesel / 1.4-1.5 turbo petrol by year.",
+        "typicalUsedPrice": "Good resale; turbo-petrol DCT cars price lower than diesel automatics.",
+        "runningCost": "Moderate. DCT clutch repair (if abused) is expensive - test in traffic.",
+        "commonIssues": "DCT shudder (turbo petrol), sunroof drain issues, headlight/panel quality.",
+        "buyingTips": "Confirm engine + gearbox combo from the RC/variant name before judging price.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "i20",
+      "name": "Hyundai i20",
+      "aliases": [
+        "hyundai i20",
+        "i20 asta",
+        "elite i20"
+      ],
+      "badge": "Mileage ~16-20 km/l (petrol)",
+      "fields": {
+        "realRange": "Petrol: about 16-20 km/l (manual best). Diesel (older cars): about 20-24 km/l.",
+        "claimedRange": "Company claimed ~19-25 km/l depending on fuel/gearbox",
+        "batteryEngine": "1.2L petrol, 1.0L turbo petrol, or older 1.4L diesel.",
+        "typicalUsedPrice": "Good resale; turbo cars are rarer and price higher.",
+        "runningCost": "Cheapish and easy to service.",
+        "commonIssues": "Steering column noise (older cars), clutch wear, IVT rubber band feel.",
+        "buyingTips": "Check if the price is for the turbo or normal petrol - they are different cars to drive.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "harrier",
+      "name": "Tata Harrier",
+      "aliases": [
+        "tata harrier",
+        "harrier xz"
+      ],
+      "badge": "Mileage ~14-17 km/l (diesel)",
+      "fields": {
+        "realRange": "Diesel automatic: about 14-16 km/l. Manual: about 15-18 km/l.",
+        "claimedRange": "Company claimed ~16-17 km/l",
+        "batteryEngine": "2.0L diesel (same family as MG Hector / Compass).",
+        "typicalUsedPrice": "Falls faster than Creta; a clean car can be good value.",
+        "runningCost": "Diesel service is moderate; automatic gearbox oil/work is costly.",
+        "commonIssues": "DPF if used only for short trips, infotainment software, EGR soot.",
+        "buyingTips": "Take a long test drive and check for DPF warnings. Service history is very important here.",
+        "myNotes": ""
+      }
+    },
+    {
+      "id": "hector",
+      "name": "MG Hector",
+      "aliases": [
+        "mg hector",
+        "hector plus"
+      ],
+      "badge": "Mileage ~11-14 km/l (petrol), hybrid similar",
+      "fields": {
+        "realRange": "Petrol: about 11-13 km/l. Diesel manual: about 14-17 km/l. The mild-hybrid petrol is not much better in the city.",
+        "claimedRange": "Company claimed ~14-17 km/l depending on fuel (optimistic for petrol)",
+        "batteryEngine": "1.5L turbo petrol (with 48V mild hybrid on some versions) or 2.0L diesel.",
+        "typicalUsedPrice": "Petrol cars depreciate faster; diesel holds value better.",
+        "runningCost": "Petrol CVT/hybrid running cost is higher than rivals. Check parts/service near you.",
+        "commonIssues": "CVT behaviour, hybrid battery health (small battery), touchscreen/software, heavy fuel use in the city.",
+        "buyingTips": "If you run mostly in the city, check the true petrol mileage before believing the ad.",
+        "myNotes": ""
+      }
+    }
+  ],
+  "onRoad": {
+    "nexon-ev-gen1": "Approx Rs 16-18 lakh on-road when new (2020-22)",
+    "nexon-ev-max": "Approx Rs 19-22 lakh on-road when new",
+    "nexon-ev-facelift": "Approx Rs 16-21 lakh on-road when new (variant dependent)",
+    "nexon-ev-facelift-mr": "Approx Rs 15-19 lakh on-road when new (state dependent)",
+    "nexon-ev-facelift-lr": "Approx Rs 18-22 lakh on-road when new (state dependent)",
+    "nexon-ev-45": "Approx Rs 18-24 lakh on-road when new (state dependent)",
+    "curvv-ev-generic": "Approx Rs 20-30 lakh on-road when new (battery dependent)",
+    "curvv-ev-45": "Approx Rs 20-26 lakh on-road when new (state dependent)",
+    "curvv-ev-55": "Approx Rs 24-31 lakh on-road when new (state dependent)",
+    "punch-ev": "Approx Rs 11-17 lakh on-road when new (battery dependent)",
+    "tiago-ev": "Approx Rs 10-13 lakh on-road when new",
+    "tigor-ev": "Approx Rs 13-16 lakh on-road when new",
+    "mg-zs-ev": "Approx Rs 26-33 lakh on-road when new",
+    "hyundai-kona-ev": "Approx Rs 27-32 lakh on-road when new",
+    "xuv400": "Approx Rs 18-24 lakh on-road when new",
+    "ec3-ev": "Approx Rs 11-14 lakh on-road when new",
+    "mg-comet": "Approx Rs 8-10 lakh on-road when new",
+    "nexon-generic": "Approx Rs 9-18 lakh on-road when new (fuel / variant dependent)",
+    "nexon-petrol": "Approx Rs 9-15 lakh on-road when new (pre-facelift)",
+    "nexon-diesel": "Approx Rs 11-16 lakh on-road when new (pre-facelift)",
+    "nexon-petrol-facelift": "Approx Rs 10-17 lakh on-road when new (variant dependent)",
+    "nexon-diesel-facelift": "Approx Rs 12-19 lakh on-road when new (variant dependent)",
+    "nexon-cng": "Approx Rs 13-18 lakh on-road when new",
+    "curvv-generic": "Approx Rs 13-30 lakh on-road when new (fuel / battery dependent)",
+    "curvv-petrol": "Approx Rs 13-22 lakh on-road when new",
+    "curvv-diesel": "Approx Rs 14-23 lakh on-road when new",
+    "punch-petrol": "Approx Rs 6.5-11 lakh on-road when new",
+    "creta": "Approx Rs 12-23 lakh on-road when new (variant dependent)",
+    "baleno": "Approx Rs 7.5-12 lakh on-road when new",
+    "swift": "Approx Rs 6.5-11 lakh on-road when new",
+    "brezza": "Approx Rs 10-17 lakh on-road when new",
+    "thar": "Approx Rs 16-26 lakh on-road when new",
+    "innova-crysta": "Approx Rs 21-32 lakh on-road when new",
+    "seltos": "Approx Rs 13-23 lakh on-road when new",
+    "i20": "Approx Rs 7-12 lakh on-road when new",
+    "harrier": "Approx Rs 19-28 lakh on-road when new",
+    "hector": "Approx Rs 17-27 lakh on-road when new"
+  }
+}

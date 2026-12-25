@@ -1,0 +1,2143 @@
+{
+  "meta": {
+    "vehicleSchema": "1.0.0",
+    "valuationSchema": "1.0.0",
+    "vehicleGeneratedAt": "2026-12-25",
+    "valuationGeneratedAt": "2026-12-25"
+  },
+  "buyer": {
+    "primaryCity": "Bengaluru",
+    "maxBudgetInr": 700000,
+    "preferredMinInr": 450000,
+    "preferredMaxInr": 600000,
+    "reserveMinInr": 30000,
+    "reserveMaxInr": 100000,
+    "maxListingPriceInr": 700000,
+    "curvvPolicy": "REFERENCE_ONLY_EXCLUDE_FROM_ACTIVE_SHORTLIST"
+  },
+  "marketStatus": {
+    "TATA_NEXON": {
+      "priority": "A",
+      "reason": "Older petrol/diesel examples can plausibly fit the budget; verify year, variant and condition."
+    },
+    "MARUTI_BALENO": {
+      "priority": "A",
+      "reason": "Broad used supply and lower running-cost profile."
+    },
+    "HYUNDAI_I20": {
+      "priority": "A",
+      "reason": "Several older generations may fit the preferred band."
+    },
+    "TATA_ALTROZ": {
+      "priority": "A",
+      "reason": "Early examples may fit; inspect service and condition."
+    },
+    "MARUTI_BREZZA": {
+      "priority": "A",
+      "reason": "Older examples may fit; later petrol generation may exceed preferred band."
+    },
+    "HONDA_AMAZE": {
+      "priority": "A",
+      "reason": "Practical sedan; broad year/fuel mix."
+    },
+    "TATA_TIAGO": {
+      "priority": "B",
+      "reason": "Lower-cost ownership candidate."
+    },
+    "TATA_TIAGO_EV": {
+      "priority": "A_EV",
+      "reason": "Potential fit only after battery SOH and warranty verification."
+    },
+    "MARUTI_SWIFT": {
+      "priority": "B",
+      "reason": "Strong service network; inspect usage and accident history."
+    },
+    "HYUNDAI_GRAND_I10_NIOS": {
+      "priority": "B",
+      "reason": "City-friendly lower-cost option."
+    },
+    "NISSAN_MAGNITE": {
+      "priority": "B",
+      "reason": "Early examples may fit; local service support matters."
+    },
+    "RENAULT_KIGER": {
+      "priority": "B",
+      "reason": "Early examples may fit; inspect turbo/CVT and support."
+    },
+    "MAHINDRA_XUV300": {
+      "priority": "B",
+      "reason": "Older examples may fit; verify gearbox and service history."
+    },
+    "FORD_ECOSPORT": {
+      "priority": "C",
+      "reason": "Can fit budget but post-exit service/parts support is a key risk."
+    },
+    "HONDA_JAZZ": {
+      "priority": "C",
+      "reason": "Discontinued model; inspect age and parts support."
+    },
+    "RENAULT_DUSTER": {
+      "priority": "C",
+      "reason": "Potentially affordable but age-related repair risk is elevated."
+    },
+    "TATA_CURVV": {
+      "priority": "REFERENCE_ONLY",
+      "reason": "Outside current budget; retain only for model/variant identity matching."
+    }
+  },
+  "benchmarks": [],
+  "vehicles": [
+    {
+      "id": "TATA_NEXON",
+      "make": "Tata",
+      "model": "Nexon",
+      "aliases": [
+        "Nexon",
+        "Tata Nexon"
+      ],
+      "priorityMaster": "HIGH",
+      "budgetFit": "GOOD_FOR_OLDER_YEARS",
+      "notes": [
+        "Strong candidate only when year, kilometres and condition place it within budget."
+      ],
+      "generations": [
+        {
+          "id": "NEXON_GEN1_PRE_FACELIFT",
+          "label": "First generation, pre-facelift",
+          "yearStart": 2017,
+          "yearEnd": 2020,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Revotron turbo",
+              "cc": 1199,
+              "code": "REVOTRON_1.2T",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 17,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 12,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range; driving-dependent"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L Revotorq",
+              "cc": 1497,
+              "code": "REVOTORQ_1.5",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 21.5,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 16,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range; driving-dependent"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Pre-facelift exterior; identify trim from original invoice/VIN and feature set."
+          ],
+          "watch": [
+            "Petrol turbo: inspect turbo plumbing, oil leaks, cooling system and clutch/AMT behaviour.",
+            "Diesel: inspect DPF/EGR-related symptoms where applicable, injector health, turbo and clutch.",
+            "Check infotainment/electrical glitches and suspension noise."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        },
+        {
+          "id": "NEXON_GEN1_FACELIFT",
+          "label": "First generation facelift",
+          "yearStart": 2020,
+          "yearEnd": 2023,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Revotron turbo",
+              "cc": 1199,
+              "code": "REVOTRON_1.2T",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 17,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 12,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L Revotorq",
+              "cc": 1497,
+              "code": "REVOTORQ_1.5",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 22.4,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 16.5,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Facelift styling; infotainment, sunroof, connected features and safety equipment vary by trim."
+          ],
+          "watch": [
+            "Check DCT/AMT behaviour only where applicable; Nexon ICE in this period primarily MT/AMT.",
+            "Inspect turbo, cooling, clutch, suspension and electrical systems."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        },
+        {
+          "id": "NEXON_GEN2_FACELIFT",
+          "label": "Second major facelift",
+          "yearStart": 2023,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Revotron turbo",
+              "cc": 1199,
+              "code": "REVOTRON_1.2T",
+              "gearbox": [
+                "MT",
+                "AMT",
+                "DCA"
+              ],
+              "claimed": {
+                "value": 17.4,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 12,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Hyperion TGDi turbo",
+              "cc": 1199,
+              "code": "HYPERION_TGDI_1.2",
+              "gearbox": [
+                "MT",
+                "DCA"
+              ],
+              "claimed": {
+                "value": 18,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L Revotorq",
+              "cc": 1497,
+              "code": "REVOTORQ_1.5",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 23.2,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "New dashboard/interior and revised powertrain/trim nomenclature; do not map trim from badge alone."
+          ],
+          "watch": [
+            "Verify exact engine and transmission from VIN/invoice; inspect DCA/AMT shift quality and software updates."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MARUTI_BALENO",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "aliases": [
+        "Baleno",
+        "Maruti Baleno"
+      ],
+      "priorityMaster": "HIGH",
+      "budgetFit": "GOOD",
+      "notes": [
+        "Good running-cost and service-network candidate."
+      ],
+      "generations": [
+        {
+          "id": "BALENO_GEN1",
+          "label": "First generation",
+          "yearStart": 2015,
+          "yearEnd": 2022,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L K-Series",
+              "cc": 1197,
+              "code": "K12",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": {
+                "value": 21.4,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 15,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.3L DDiS",
+              "cc": 1248,
+              "code": "DDIS_1.3",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 27.4,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 20,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Dualjet",
+              "cc": 1197,
+              "code": "K12N",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": {
+                "value": 23.8,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Pre-2022 generation; diesel discontinued in later period; verify fuel from RC/VIN."
+          ],
+          "watch": [
+            "Diesel: check injector, turbo, EGR and clutch condition; petrol: check CVT service/operation and suspension."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        },
+        {
+          "id": "BALENO_GEN2",
+          "label": "Second generation",
+          "yearStart": 2022,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Dualjet",
+              "cc": 1197,
+              "code": "K12N",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 22.9,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 17,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "CNG",
+              "engine": "1.2L Dualjet CNG",
+              "cc": 1197,
+              "code": "K12N_CNG",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 30.6,
+                "unit": "KM_PER_KG",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "2022 redesign; AMT offered instead of earlier CVT on relevant trims."
+          ],
+          "watch": [
+            "Check AMT clutch/actuator behaviour; inspect CNG cylinder hydro-test date, leak test and RC endorsement."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HYUNDAI_I20",
+      "make": "Hyundai",
+      "model": "i20",
+      "aliases": [
+        "i20",
+        "Elite i20",
+        "Hyundai i20"
+      ],
+      "priorityMaster": "HIGH",
+      "budgetFit": "GOOD",
+      "notes": [
+        "Check insurance and repair history carefully; premium trims can carry higher repair costs."
+      ],
+      "generations": [
+        {
+          "id": "I20_ELITE",
+          "label": "Elite i20 generation",
+          "yearStart": 2014,
+          "yearEnd": 2020,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Kappa",
+              "cc": 1197,
+              "code": "KAPPA_1.2",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": {
+                "value": 18.6,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 13,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.4L CRDi",
+              "cc": 1396,
+              "code": "CRDI_1.4",
+              "gearbox": [
+                "MT",
+                "AT"
+              ],
+              "claimed": {
+                "value": 22.5,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 16,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Elite i20 name used for this generation; check exact trim and gearbox."
+          ],
+          "watch": [
+            "Diesel automatic is uncommon/variant-specific; verify transmission from documents. Check steering and suspension noises."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        },
+        {
+          "id": "I20_GEN3",
+          "label": "Third generation",
+          "yearStart": 2020,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Kappa",
+              "cc": 1197,
+              "code": "KAPPA_1.2",
+              "gearbox": [
+                "MT",
+                "IVT"
+              ],
+              "claimed": {
+                "value": 20.3,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 14,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "PETROL",
+              "engine": "1.0L turbo GDi",
+              "cc": 998,
+              "code": "KAPPA_1.0T",
+              "gearbox": [
+                "iMT",
+                "DCT"
+              ],
+              "claimed": {
+                "value": 20.2,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L CRDi",
+              "cc": 1493,
+              "code": "CRDI_1.5",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 25.2,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Third-generation styling; IVT/DCT/iMT availability is trim and year dependent."
+          ],
+          "watch": [
+            "DCT: inspect low-speed judder/overheating warnings and service history; turbo: check boost leaks."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TATA_ALTROZ",
+      "make": "Tata",
+      "model": "Altroz",
+      "aliases": [
+        "Altroz",
+        "Tata Altroz"
+      ],
+      "priorityMaster": "HIGH",
+      "budgetFit": "GOOD",
+      "notes": [
+        "Potential value pick; compare diesel maintenance cost against annual usage."
+      ],
+      "generations": [
+        {
+          "id": "ALTROZ_GEN1",
+          "label": "First generation",
+          "yearStart": 2020,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Revotron naturally aspirated",
+              "cc": 1199,
+              "code": "REVOTRON_1.2",
+              "gearbox": [
+                "MT",
+                "DCA"
+              ],
+              "claimed": {
+                "value": 19,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 13,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L Revotorq",
+              "cc": 1497,
+              "code": "REVOTORQ_1.5",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 23,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 17,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L iTurbo",
+              "cc": 1199,
+              "code": "ITURBO_1.2",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 18,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "CNG",
+              "engine": "1.2L iCNG",
+              "cc": 1199,
+              "code": "ICNG_1.2",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": null,
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Identify facelift/year and CNG variant carefully; trim names changed over time."
+          ],
+          "watch": [
+            "Check clutch, gearbox engagement, infotainment/electrical functions and service records.",
+            "CNG: inspect cylinder certification, leak test and boot installation."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MARUTI_BREZZA",
+      "make": "Maruti Suzuki",
+      "model": "Vitara Brezza / Brezza",
+      "aliases": [
+        "Vitara Brezza",
+        "Brezza"
+      ],
+      "priorityMaster": "HIGH",
+      "budgetFit": "GOOD_FOR_OLDER_YEARS",
+      "notes": [
+        "Older examples may fit budget; newer generation likely exceeds target."
+      ],
+      "generations": [
+        {
+          "id": "BREZZA_GEN1",
+          "label": "First generation Vitara Brezza",
+          "yearStart": 2016,
+          "yearEnd": 2022,
+          "powertrains": [
+            {
+              "fuel": "DIESEL",
+              "engine": "1.3L DDiS",
+              "cc": 1248,
+              "code": "DDIS_1.3",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 24.3,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 18,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "PETROL",
+              "engine": "1.5L K15B",
+              "cc": 1462,
+              "code": "K15B",
+              "gearbox": [
+                "MT",
+                "AT"
+              ],
+              "claimed": {
+                "value": 17,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 12.5,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Pre-2020 examples are diesel; petrol introduced with 2020 facelift."
+          ],
+          "watch": [
+            "Diesel: check DDiS turbo/injector/EGR and clutch/AMT; petrol AT: verify smooth shifts and service history."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        },
+        {
+          "id": "BREZZA_GEN2",
+          "label": "Second generation Brezza",
+          "yearStart": 2022,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.5L K15C",
+              "cc": 1462,
+              "code": "K15C",
+              "gearbox": [
+                "MT",
+                "AT"
+              ],
+              "claimed": {
+                "value": 20.1,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 14,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "CNG",
+              "engine": "1.5L K15C CNG",
+              "cc": 1462,
+              "code": "K15C_CNG",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 25.5,
+                "unit": "KM_PER_KG",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Name changed from Vitara Brezza to Brezza; CNG introduced later."
+          ],
+          "watch": [
+            "CNG cylinder inspection and RC endorsement; inspect automatic gearbox and mild-hybrid system where fitted."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HONDA_AMAZE",
+      "make": "Honda",
+      "model": "Amaze",
+      "aliases": [
+        "Amaze",
+        "Honda Amaze"
+      ],
+      "priorityMaster": "HIGH",
+      "budgetFit": "GOOD",
+      "notes": [
+        "Practical sedan; boot and rear-seat use case may be attractive."
+      ],
+      "generations": [
+        {
+          "id": "AMAZE_GEN2",
+          "label": "Second generation",
+          "yearStart": 2018,
+          "yearEnd": 2024,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L i-VTEC",
+              "cc": 1199,
+              "code": "IVTEC_1.2",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": {
+                "value": 18.6,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 13.5,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L i-DTEC",
+              "cc": 1498,
+              "code": "IDTEC_1.5",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": {
+                "value": 24.7,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 18,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "CVT availability differs by fuel/year; confirm exact combination from VIN/invoice."
+          ],
+          "watch": [
+            "CVT: inspect fluid/service history and judder; diesel: inspect DPF/EGR/injectors and clutch."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        },
+        {
+          "id": "AMAZE_GEN3",
+          "label": "Third generation",
+          "yearStart": 2024,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L i-VTEC",
+              "cc": 1199,
+              "code": "IVTEC_1.2",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": null,
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Newer generation is likely outside current budget."
+          ],
+          "watch": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year and ownership count.",
+            "Inspect structural repairs, paint thickness variation, underbody and flood damage.",
+            "Check complete service history and pending recalls/service campaigns with an authorised workshop.",
+            "Perform cold start, OBD scan, road test and independent pre-purchase inspection."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TATA_TIAGO",
+      "make": "Tata",
+      "model": "Tiago",
+      "aliases": [
+        "Tiago",
+        "Tata Tiago"
+      ],
+      "priorityMaster": "MEDIUM",
+      "budgetFit": "GOOD",
+      "notes": [
+        "Lower acquisition and repair cost candidate."
+      ],
+      "generations": [
+        {
+          "id": "TIAGO_GEN1",
+          "label": "First generation",
+          "yearStart": 2016,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Revotron",
+              "cc": 1199,
+              "code": "REVOTRON_1.2",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 20,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 14,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "CNG",
+              "engine": "1.2L iCNG",
+              "cc": 1199,
+              "code": "ICNG_1.2",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 26.5,
+                "unit": "KM_PER_KG",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "CNG and AMT availability depends on model year."
+          ],
+          "watch": [
+            "Check engine mounts, clutch/AMT, suspension, cooling and electrical accessories; CNG cylinder test."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TATA_TIAGO_EV",
+      "make": "Tata",
+      "model": "Tiago EV",
+      "aliases": [
+        "Tiago EV",
+        "Tata Tiago electric"
+      ],
+      "priorityMaster": "HIGH",
+      "budgetFit": "POSSIBLE_WITH_BATTERY_DUE_DILIGENCE",
+      "notes": [
+        "Prioritise battery SOH, warranty transfer and pack inspection over odometer alone."
+      ],
+      "generations": [
+        {
+          "id": "TIAGO_EV_GEN1",
+          "label": "First generation",
+          "yearStart": 2022,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "ELECTRIC",
+              "engine": "Permanent magnet synchronous motor",
+              "cc": null,
+              "code": "PMSM",
+              "gearbox": [
+                "AT"
+              ],
+              "claimed": {
+                "value": 315,
+                "unit": "KM_PER_CHARGE",
+                "basis": "MIDC; variant-dependent"
+              },
+              "real": {
+                "value": 190,
+                "unit": "KM_PER_CHARGE",
+                "basis": "indicative mixed-use; conditions-dependent"
+              },
+              "battery": {
+                "chemistry": "LFP",
+                "capacityKwh": [
+                  19.2,
+                  24
+                ],
+                "claimedRangeKm": [
+                  250,
+                  315
+                ],
+                "sohRequired": true
+              },
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Early and later trim/range packages differ; identify battery pack using VIN/invoice and diagnostic report."
+          ],
+          "watch": [
+            "Read battery state-of-health (SOH) using OEM-capable diagnostic tooling; do not infer SOH from dashboard range.",
+            "Check battery warranty start date, kilometre/time limits, exclusions and transferability in writing.",
+            "Inspect underbody battery enclosure for impact, dents, corrosion or evidence of opening.",
+            "Run a full AC and DC charging session where practical; verify charge-port locking and thermal warnings.",
+            "Compare displayed range only after a controlled drive; account for temperature, HVAC, speed and driving style.",
+            "Check motor/inverter fault codes, coolant circuits where applicable, 12V battery and regenerative braking.",
+            "Verify home charger, portable charger, cables and installation paperwork are included in the sale.",
+            "Confirm onboard charger rating and DC fast-charging capability for the exact variant."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year and ownership count.",
+            "Inspect structural repairs, paint thickness variation, underbody and flood damage.",
+            "Check complete service history and pending recalls/service campaigns with an authorised workshop.",
+            "Perform cold start, OBD scan, road test and independent pre-purchase inspection."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MARUTI_SWIFT",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "aliases": [
+        "Swift",
+        "Maruti Swift"
+      ],
+      "priorityMaster": "MEDIUM",
+      "budgetFit": "GOOD",
+      "notes": [
+        "Very broad service ecosystem; inspect previous commercial/fleet use."
+      ],
+      "generations": [
+        {
+          "id": "SWIFT_GEN3",
+          "label": "Third generation",
+          "yearStart": 2018,
+          "yearEnd": 2024,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L K12",
+              "cc": 1197,
+              "code": "K12",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 23.2,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 16,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.3L DDiS",
+              "cc": 1248,
+              "code": "DDIS_1.3",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 28.4,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 20,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Diesel was discontinued with the 2020 BS6 transition; check year/fuel carefully."
+          ],
+          "watch": [
+            "Check clutch, AMT actuator behaviour, suspension and accident repairs; diesel: inspect emissions equipment."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        },
+        {
+          "id": "SWIFT_GEN4",
+          "label": "Fourth generation",
+          "yearStart": 2024,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Z-Series",
+              "cc": 1197,
+              "code": "Z12E",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 25.7,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "CNG",
+              "engine": "1.2L Z-Series CNG",
+              "cc": 1197,
+              "code": "Z12E_CNG",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 32.9,
+                "unit": "KM_PER_KG",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "2024 redesign; likely outside preferred price range for low-age examples."
+          ],
+          "watch": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year and ownership count.",
+            "Inspect structural repairs, paint thickness variation, underbody and flood damage.",
+            "Check complete service history and pending recalls/service campaigns with an authorised workshop.",
+            "Perform cold start, OBD scan, road test and independent pre-purchase inspection."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HYUNDAI_GRAND_I10_NIOS",
+      "make": "Hyundai",
+      "model": "Grand i10 Nios",
+      "aliases": [
+        "Grand i10 Nios",
+        "i10 Nios"
+      ],
+      "priorityMaster": "MEDIUM",
+      "budgetFit": "GOOD",
+      "notes": [
+        "Compact city car with manageable ownership cost."
+      ],
+      "generations": [
+        {
+          "id": "NIOS_GEN1",
+          "label": "First generation",
+          "yearStart": 2019,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Kappa",
+              "cc": 1197,
+              "code": "KAPPA_1.2",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 20.7,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 14,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "CNG",
+              "engine": "1.2L Kappa CNG",
+              "cc": 1197,
+              "code": "KAPPA_1.2_CNG",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 28,
+                "unit": "KM_PER_KG",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.2L diesel",
+              "cc": 1186,
+              "code": "U2_1.2",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": null,
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Diesel was offered in early BS6-era versions and later discontinued; verify exact year."
+          ],
+          "watch": [
+            "Check AMT shift quality, clutch, steering/suspension, AC performance and CNG cylinder documentation."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NISSAN_MAGNITE",
+      "make": "Nissan",
+      "model": "Magnite",
+      "aliases": [
+        "Magnite",
+        "Nissan Magnite"
+      ],
+      "priorityMaster": "MEDIUM",
+      "budgetFit": "POSSIBLE_FOR_EARLY_YEARS",
+      "notes": [
+        "Newer examples may exceed budget; assess local service access."
+      ],
+      "generations": [
+        {
+          "id": "MAGNITE_GEN1",
+          "label": "First generation",
+          "yearStart": 2020,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.0L naturally aspirated",
+              "cc": 999,
+              "code": "HR10_NA",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 19.4,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 13,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "PETROL",
+              "engine": "1.0L turbo",
+              "cc": 999,
+              "code": "HR10_TURBO",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": {
+                "value": 20,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 13,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Pre/post facelift and trim updates affect equipment; verify exact variant."
+          ],
+          "watch": [
+            "Check turbo/CVT operation, service support history, infotainment, AC and suspension."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RENAULT_KIGER",
+      "make": "Renault",
+      "model": "Kiger",
+      "aliases": [
+        "Kiger",
+        "Renault Kiger"
+      ],
+      "priorityMaster": "MEDIUM",
+      "budgetFit": "POSSIBLE_FOR_EARLY_YEARS",
+      "notes": [
+        "Consider if clean, priced materially below comparable Nexon/Brezza."
+      ],
+      "generations": [
+        {
+          "id": "KIGER_GEN1",
+          "label": "First generation",
+          "yearStart": 2021,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.0L naturally aspirated",
+              "cc": 999,
+              "code": "B4D_1.0",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 20.5,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 13.5,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "PETROL",
+              "engine": "1.0L turbo",
+              "cc": 999,
+              "code": "HRA0_TURBO",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": {
+                "value": 20.5,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 13,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Identify NA vs turbo and transmission from invoice/VIN; badges may be absent."
+          ],
+          "watch": [
+            "Check turbo oil/coolant leaks, CVT behaviour, electronics and service record continuity."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAHINDRA_XUV300",
+      "make": "Mahindra",
+      "model": "XUV300",
+      "aliases": [
+        "XUV300",
+        "Mahindra XUV 3XO predecessor"
+      ],
+      "priorityMaster": "MEDIUM",
+      "budgetFit": "POSSIBLE_FOR_EARLY_YEARS",
+      "notes": [
+        "Good safety-oriented option if service history and parts costs are acceptable."
+      ],
+      "generations": [
+        {
+          "id": "XUV300_GEN1",
+          "label": "First generation",
+          "yearStart": 2019,
+          "yearEnd": 2024,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L turbo petrol",
+              "cc": 1197,
+              "code": "MSTALLION_1.2",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 17,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 11.5,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L diesel",
+              "cc": 1497,
+              "code": "MHAWK_1.5",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 20,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 15,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Pre-3XO model; late model-year facelift and transmission availability vary."
+          ],
+          "watch": [
+            "Check clutch/AMT, turbo, DPF/EGR on diesel, suspension and electrical functions."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FORD_ECOSPORT",
+      "make": "Ford",
+      "model": "EcoSport",
+      "aliases": [
+        "EcoSport",
+        "Ford EcoSport"
+      ],
+      "priorityMaster": "LOW",
+      "budgetFit": "GOOD_BUT_SUPPORT_RISK",
+      "notes": [
+        "Only buy after confirming a dependable local specialist and parts supply."
+      ],
+      "generations": [
+        {
+          "id": "ECOSPORT_GEN1",
+          "label": "First generation India",
+          "yearStart": 2013,
+          "yearEnd": 2021,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.5L Ti-VCT",
+              "cc": 1499,
+              "code": "SIGMA_1.5",
+              "gearbox": [
+                "MT",
+                "AT"
+              ],
+              "claimed": {
+                "value": 15.9,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 11,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "PETROL",
+              "engine": "1.0L EcoBoost",
+              "cc": 999,
+              "code": "ECOBOOST_1.0",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 18.9,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L TDCi",
+              "cc": 1498,
+              "code": "TDCI_1.5",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 23,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 17,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Ford India manufacturing exit; verify local service/parts availability and exact engine."
+          ],
+          "watch": [
+            "Check service and parts support locally before purchase; inspect diesel turbo/injectors/DPF, petrol AT service history and EcoBoost cooling system."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HONDA_JAZZ",
+      "make": "Honda",
+      "model": "Jazz",
+      "aliases": [
+        "Jazz",
+        "Honda Jazz"
+      ],
+      "priorityMaster": "LOW",
+      "budgetFit": "GOOD",
+      "notes": [
+        "Spacious hatchback; age and discontinued-model support are key factors."
+      ],
+      "generations": [
+        {
+          "id": "JAZZ_GEN2",
+          "label": "Second generation India",
+          "yearStart": 2015,
+          "yearEnd": 2020,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L i-VTEC",
+              "cc": 1199,
+              "code": "IVTEC_1.2",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": {
+                "value": 18.2,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 13,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L i-DTEC",
+              "cc": 1498,
+              "code": "IDTEC_1.5",
+              "gearbox": [
+                "MT"
+              ],
+              "claimed": {
+                "value": 27.3,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 19,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Discontinued in India; confirm spare parts/service support and variant."
+          ],
+          "watch": [
+            "Check CVT fluid history, diesel clutch/injectors, suspension and age-related rubber/electrical components."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RENAULT_DUSTER",
+      "make": "Renault",
+      "model": "Duster",
+      "aliases": [
+        "Duster",
+        "Renault Duster"
+      ],
+      "priorityMaster": "LOW",
+      "budgetFit": "GOOD_BUT_AGE_RISK",
+      "notes": [
+        "Can fit budget but age-related repairs can overwhelm purchase-price savings."
+      ],
+      "generations": [
+        {
+          "id": "DUSTER_GEN1",
+          "label": "First generation India",
+          "yearStart": 2012,
+          "yearEnd": 2022,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.5L petrol",
+              "cc": 1498,
+              "code": "H4K_1.5",
+              "gearbox": [
+                "MT",
+                "CVT"
+              ],
+              "claimed": {
+                "value": 14.3,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 10.5,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L dCi",
+              "cc": 1461,
+              "code": "K9K_1.5",
+              "gearbox": [
+                "MT",
+                "AMT"
+              ],
+              "claimed": {
+                "value": 19.8,
+                "unit": "KM_PER_L",
+                "basis": "ARAI; variant-dependent"
+              },
+              "real": {
+                "value": 15,
+                "unit": "KM_PER_L",
+                "basis": "indicative mixed-use range"
+              },
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Older model; engine/transmission options and AWD availability vary by year."
+          ],
+          "watch": [
+            "Inspect suspension, steering, turbo/injectors, clutch/AMT, cooling and underbody; check AWD drivetrain if equipped."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TATA_CURVV",
+      "make": "Tata",
+      "model": "Curvv",
+      "aliases": [
+        "Curvv",
+        "Tata Curvv"
+      ],
+      "priorityMaster": "REFERENCE_ONLY",
+      "budgetFit": "NOT_REALISTIC_WITH_CURRENT_BUDGET",
+      "notes": [
+        "Do not let Curvv dominate active market search; retain only as a master-data reference."
+      ],
+      "generations": [
+        {
+          "id": "CURVV_ICE_GEN1",
+          "label": "First generation ICE",
+          "yearStart": 2024,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Revotron turbo",
+              "cc": 1199,
+              "code": "REVOTRON_1.2T",
+              "gearbox": [
+                "MT",
+                "DCA"
+              ],
+              "claimed": null,
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "PETROL",
+              "engine": "1.2L Hyperion TGDi",
+              "cc": 1199,
+              "code": "HYPERION_TGDI_1.2",
+              "gearbox": [
+                "MT",
+                "DCA"
+              ],
+              "claimed": null,
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            },
+            {
+              "fuel": "DIESEL",
+              "engine": "1.5L Kryojet",
+              "cc": 1497,
+              "code": "KRYOJET_1.5",
+              "gearbox": [
+                "MT",
+                "DCA"
+              ],
+              "claimed": null,
+              "real": null,
+              "battery": null,
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Reference-only model for this buyer profile; not an active purchase target at current budget."
+          ],
+          "watch": [
+            "Verify exact engine/gearbox/trim from invoice; check DCA service history and ADAS/sensor calibration after repairs."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year, insurance validity, hypothecation closure and ownership count.",
+            "Check service invoices, odometer consistency, tyre DOT dates, battery age and scheduled maintenance.",
+            "Inspect chassis rails, pillars, apron, radiator support, boot floor and underbody for structural repairs.",
+            "Check paint thickness/panel gaps, flood signs, cabin odour, seat rails, wiring and corrosion.",
+            "Cold-start engine; inspect smoke, leaks, abnormal noise, idle stability, clutch, gearbox and cooling system.",
+            "Scan all ECUs for stored/pending codes; test ABS, airbags, ESP, sensors, infotainment and HVAC.",
+            "Road-test at city and highway speeds; check braking, steering pull, suspension knocks and alignment.",
+            "Get an independent pre-purchase inspection; verify pending challans, NOC requirements and insurance claim history."
+          ]
+        },
+        {
+          "id": "CURVV_EV_GEN1",
+          "label": "First generation EV",
+          "yearStart": 2024,
+          "yearEnd": null,
+          "powertrains": [
+            {
+              "fuel": "ELECTRIC",
+              "engine": "Permanent magnet synchronous motor",
+              "cc": null,
+              "code": "PMSM",
+              "gearbox": [
+                "AT"
+              ],
+              "claimed": null,
+              "real": null,
+              "battery": {
+                "chemistry": "LFP",
+                "capacityKwh": [
+                  45,
+                  55
+                ],
+                "claimedRangeKm": [
+                  430,
+                  502
+                ],
+                "sohRequired": true
+              },
+              "histPrices": [],
+              "confidence": "MEDIUM"
+            }
+          ],
+          "clues": [
+            "Reference-only model; retain for identity matching but exclude from active sub-₹7L buying shortlist."
+          ],
+          "watch": [
+            "Read battery state-of-health (SOH) using OEM-capable diagnostic tooling; do not infer SOH from dashboard range.",
+            "Check battery warranty start date, kilometre/time limits, exclusions and transferability in writing.",
+            "Inspect underbody battery enclosure for impact, dents, corrosion or evidence of opening.",
+            "Run a full AC and DC charging session where practical; verify charge-port locking and thermal warnings.",
+            "Compare displayed range only after a controlled drive; account for temperature, HVAC, speed and driving style.",
+            "Check motor/inverter fault codes, coolant circuits where applicable, 12V battery and regenerative braking.",
+            "Verify home charger, portable charger, cables and installation paperwork are included in the sale."
+          ],
+          "checklist": [
+            "Verify RC, VIN/chassis number, manufacture month/year and ownership count.",
+            "Inspect structural repairs, paint thickness variation, underbody and flood damage.",
+            "Check complete service history and pending recalls/service campaigns with an authorised workshop.",
+            "Perform cold start, OBD scan, road test and independent pre-purchase inspection."
+          ]
+        }
+      ]
+    }
+  ]
+}

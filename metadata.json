@@ -1,0 +1,6 @@
+{
+  "name": "OLX Match Studio",
+  "description": "Fuzzy matching debugger, alias manager, valuation benchmark editor, and upgraded extension exporter for olx-car-info-extension.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
